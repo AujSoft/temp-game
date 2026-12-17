@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://dnfps3onxmuob"]
+
+[ext_resource type="PackedScene" uid="uid://c6bodpki3ufpa" path="res://objects/wall.tscn" id="1_a1ro3"]
+[ext_resource type="PackedScene" uid="uid://d25falfsmwvwv" path="res://objects/static-ball.tscn" id="2_626k8"]
+[ext_resource type="Script" uid="uid://b5ylmb3v5uen" path="res://objects/system-rewird.gd" id="3_w2e1q"]
+[ext_resource type="Script" uid="uid://g01st87a2frg" path="res://second-hole.gd" id="4_73f5v"]
+[ext_resource type="Script" uid="uid://df1l6hrm24m1o" path="res://objects/three-hole.gd" id="5_q2ejr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgvwy"]
+size = Vector2(125, 97)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qseum"]
+size = Vector2(131, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_irsy8"]
+size = Vector2(112, 92)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62ylw"]
+size = Vector2(124, 91)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlh60"]
+size = Vector2(138, 92)
+
+[node name="Node2D" type="Node2D" unique_id=724512788]
+
+[node name="border-upside" parent="." unique_id=712501534 instance=ExtResource("1_a1ro3")]
+position = Vector2(537, 34)
+scale = Vector2(17.240002, 1)
+
+[node name="border-downside" parent="." unique_id=1763356870 instance=ExtResource("1_a1ro3")]
+position = Vector2(536, 1888)
+scale = Vector2(17.240002, 1)
+
+[node name="border-leftside" parent="." unique_id=2106957927 instance=ExtResource("1_a1ro3")]
+position = Vector2(0, 959)
+rotation = -1.5707964
+scale = Vector2(30.520004, 1)
+
+[node name="border-rightside" parent="." unique_id=1338574967 instance=ExtResource("1_a1ro3")]
+position = Vector2(1057, 899.00006)
+rotation = -1.5707964
+scale = Vector2(32.040005, 1)
+
+[node name="static-bal" parent="." unique_id=1399571531 instance=ExtResource("2_626k8")]
+position = Vector2(169, 1025)
+
+[node name="static-bal5" parent="." unique_id=1011381971 instance=ExtResource("2_626k8")]
+position = Vector2(380, 1232)
+
+[node name="static-bal7" parent="." unique_id=614182091 instance=ExtResource("2_626k8")]
+position = Vector2(183, 1231.9999)
+rotation = 0.5235988
+
+[node name="static-bal8" parent="." unique_id=1763134793 instance=ExtResource("2_626k8")]
+position = Vector2(857.00006, 1231.9999)
+rotation = 0.5235988
+
+[node name="static-bal6" parent="." unique_id=998174476 instance=ExtResource("2_626k8")]
+position = Vector2(604, 1232)
+rotation = -2.8797934
+
+[node name="static-bal2" parent="." unique_id=1198489773 instance=ExtResource("2_626k8")]
+position = Vector2(376, 1025)
+rotation = 2.732265
+
+[node name="static-bal3" parent="." unique_id=1557179932 instance=ExtResource("2_626k8")]
+position = Vector2(609, 1024.9999)
+rotation = 2.732265
+
+[node name="static-bal4" parent="." unique_id=909300968 instance=ExtResource("2_626k8")]
+position = Vector2(852, 1024.9999)
+rotation = 2.732265
+
+[node name="StaticBody2D" parent="." unique_id=993984991 instance=ExtResource("1_a1ro3")]
+position = Vector2(176, 1797)
+scale = Vector2(1, 1.9200001)
+
+[node name="StaticBody2D2" parent="." unique_id=1189386780 instance=ExtResource("1_a1ro3")]
+position = Vector2(703, 1797)
+scale = Vector2(1, 1.9200001)
+
+[node name="StaticBody2D5" parent="." unique_id=368728589 instance=ExtResource("1_a1ro3")]
+position = Vector2(362, 1797)
+scale = Vector2(1, 1.9200001)
+
+[node name="StaticBody2D3" parent="." unique_id=189723962 instance=ExtResource("1_a1ro3")]
+position = Vector2(537, 1797)
+scale = Vector2(1, 1.9200001)
+
+[node name="StaticBody2D4" parent="." unique_id=292021851 instance=ExtResource("1_a1ro3")]
+position = Vector2(888, 1797)
+scale = Vector2(1, 1.9200001)
+
+[node name="first-hole" type="Area2D" parent="." unique_id=1696397487]
+position = Vector2(84, 1797)
+script = ExtResource("3_w2e1q")
+money_point = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="first-hole" unique_id=1754098777]
+position = Vector2(3.5, 13)
+shape = SubResource("RectangleShape2D_dgvwy")
+
+[node name="second-hole" type="Area2D" parent="." unique_id=1142990903]
+position = Vector2(265, 1797)
+script = ExtResource("4_73f5v")
+money_point = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="second-hole" unique_id=2140245310]
+position = Vector2(2.5, 12)
+shape = SubResource("RectangleShape2D_qseum")
+
+[node name="second-hole2" type="Area2D" parent="." unique_id=830605801]
+position = Vector2(443, 1798)
+script = ExtResource("5_q2ejr")
+money_point = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="second-hole2" unique_id=314561528]
+position = Vector2(5, 13)
+shape = SubResource("RectangleShape2D_irsy8")
+
+[node name="second-hole3" type="Area2D" parent="." unique_id=673050967]
+position = Vector2(612, 1797)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="second-hole3" unique_id=1965395260]
+position = Vector2(8, 16.5)
+shape = SubResource("RectangleShape2D_62ylw")
+
+[node name="second-hole4" type="Area2D" parent="." unique_id=951742278]
+position = Vector2(792, 1798)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="second-hole4" unique_id=1284850611]
+position = Vector2(4, 16)
+shape = SubResource("RectangleShape2D_vlh60")
+
+[connection signal="body_entered" from="first-hole" to="first-hole" method="_on_body_entered"]
+[connection signal="body_entered" from="second-hole" to="second-hole" method="_on_body_entered"]
+[connection signal="body_entered" from="second-hole2" to="second-hole2" method="_on_body_entered"]

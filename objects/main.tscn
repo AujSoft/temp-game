@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://dsb1to865b456"]
+
+[ext_resource type="PackedScene" uid="uid://mm07eqjfi1q5" path="res://objects/ball.tscn" id="1_2qr2m"]
+[ext_resource type="Script" uid="uid://y0c1bnjmyutn" path="res://objects/random-generate.gd" id="1_n3uw7"]
+[ext_resource type="PackedScene" uid="uid://rfs6drtiavdh" path="res://assets/tile_map.tscn" id="3_5wnch"]
+[ext_resource type="Script" uid="uid://bntxhop7bent2" path="res://objects/label.gd" id="3_f1df6"]
+[ext_resource type="PackedScene" uid="uid://d25falfsmwvwv" path="res://objects/static-ball.tscn" id="4_5wnch"]
+
+[node name="Node2D" type="Node2D" unique_id=309871983]
+script = ExtResource("1_n3uw7")
+
+[node name="ball" parent="." unique_id=2051926705 instance=ExtResource("1_2qr2m")]
+position = Vector2(1011, 331)
+
+[node name="Label2" type="Label" parent="." unique_id=708062708]
+offset_left = 46.000015
+offset_top = 59.0
+offset_right = 96.000015
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 60
+text = "Point: "
+script = ExtResource("3_f1df6")
+
+[node name="TileMap" parent="." unique_id=488386872 instance=ExtResource("3_5wnch")]
+position = Vector2(5, 4)
+
+[node name="static-balls" type="Node2D" parent="." unique_id=1407444597]
+position = Vector2(176, 843)
+
+[node name="static-bal19" parent="static-balls" unique_id=692569194 instance=ExtResource("4_5wnch")]
+position = Vector2(388, 620)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal18" parent="static-balls" unique_id=854385849 instance=ExtResource("4_5wnch")]
+position = Vector2(388, 413)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal17" parent="static-balls" unique_id=916308612 instance=ExtResource("4_5wnch")]
+position = Vector2(581, 620)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal16" parent="static-balls" unique_id=1534363220 instance=ExtResource("4_5wnch")]
+position = Vector2(794, 413)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal15" parent="static-balls" unique_id=1161899334 instance=ExtResource("4_5wnch")]
+position = Vector2(581, 413)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal14" parent="static-balls" unique_id=71365469 instance=ExtResource("4_5wnch")]
+position = Vector2(213, 620)
+
+[node name="static-bal13" parent="static-balls" unique_id=1351342432 instance=ExtResource("4_5wnch")]
+position = Vector2(0, 620)
+
+[node name="static-bal12" parent="static-balls" unique_id=110456868 instance=ExtResource("4_5wnch")]
+position = Vector2(213, 413)
+
+[node name="static-bal11" parent="static-balls" unique_id=729895328 instance=ExtResource("4_5wnch")]
+position = Vector2(0, 413)
+
+[node name="static-bal8" parent="static-balls" unique_id=787359529 instance=ExtResource("4_5wnch")]
+position = Vector2(794, 207)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal10" parent="static-balls" unique_id=236171067 instance=ExtResource("4_5wnch")]
+position = Vector2(388, 207)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal9" parent="static-balls" unique_id=607161241 instance=ExtResource("4_5wnch")]
+position = Vector2(388, 0)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal7" parent="static-balls" unique_id=910564191 instance=ExtResource("4_5wnch")]
+position = Vector2(581, 207)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal6" parent="static-balls" unique_id=1240060697 instance=ExtResource("4_5wnch")]
+position = Vector2(794, 0)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal5" parent="static-balls" unique_id=2141661283 instance=ExtResource("4_5wnch")]
+position = Vector2(581, 0)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="static-bal4" parent="static-balls" unique_id=549225340 instance=ExtResource("4_5wnch")]
+position = Vector2(213, 207)
+
+[node name="static-bal3" parent="static-balls" unique_id=1603736532 instance=ExtResource("4_5wnch")]
+position = Vector2(0, 207)
+
+[node name="static-bal2" parent="static-balls" unique_id=1897292132 instance=ExtResource("4_5wnch")]
+position = Vector2(213, 0)
+
+[node name="static-bal" parent="static-balls" unique_id=1399571531 instance=ExtResource("4_5wnch")]
+
+[node name="static-bal20" parent="static-balls" unique_id=1331676551 instance=ExtResource("4_5wnch")]
+position = Vector2(794, 620)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)

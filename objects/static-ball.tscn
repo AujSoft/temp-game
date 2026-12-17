@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d25falfsmwvwv"]
+
+[ext_resource type="Texture2D" uid="uid://cucoj0wk2ysuw" path="res://assets/ball.png" id="1_scj81"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qseum"]
+radius = 48.836468
+
+[node name="static-bal" type="StaticBody2D" unique_id=1399571531]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=361741763]
+scale = Vector2(3.04, 3.04)
+texture = ExtResource("1_scj81")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2139718246]
+position = Vector2(-7.1054274e-15, -1.0000001)
+rotation = -0.2617994
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CircleShape2D_qseum")
